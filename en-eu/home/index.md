@@ -4,11 +4,11 @@
 
 ClearBank is an Account Servicing Payment Service Provider (ASPSP) registered at De Nederlandsche Bank providing access to open banking services based on the Open Banking standard.
 
-The ClearBank Open Banking API powered by Ozone is based on the Open Banking Standard which allows regulated Third Party Providers (TPPs) to access Account Information Services (AIS), Payment Initiation Services (PIS) and funds confirmation requests for eligible member accounts.
+The ClearBank Open Banking API powered by Ozone is based on the Open Banking Standard which allows regulated Third Party Providers (TPPs) to access Account Information Services (AIS), Payment Initiation Services (PIS) and Funds Confirmation Requests (CBPII) for eligible member accounts.
 
-This Ozone Sandbox has been created by [Ozone](https://ozoneapi.com) to enable developers to build and test open banking enabled applications.
+This Sandbox has been created by [Ozone](https://ozoneapi.com) to enable developers to build and test open banking enabled applications.
 
-Access to these services on behalf of members is controlled by strong customer authentication within ClearBank apps as part of OpenID Connect authorisation flows. ClearBank currently supports web authentication flows.
+Access to these services on behalf of members is controlled by strong customer authentication within the ClearBank interface as part of OpenID Connect authorisation flows. ClearBank currently supports web authentication flows.
 
 You can find out more about Open Banking here: [What is Open Banking](https://www.openbanking.org.uk/what-is-open-banking/).
 
@@ -27,4 +27,3 @@ You can find out more about Open Banking here: [What is Open Banking](https://ww
   {% quicklink title="Payment Initiation Services API Specification" icon="code" href="/en-gb/docs/API%20Overview/pis.md" description="Swagger specs on Payment Initiation Services API Specification" /%}
 
 {% /quicklinks %}
-
