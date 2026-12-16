@@ -1,10 +1,10 @@
 # Sandbox
 
-Our API Sandbox contains a full simulation of our APIs but without connecting to any real customer accounts. Any developer can access this Sandbox using their own self signed certificates.
+Our Sandbox contains a full simulation of our APIs but without connecting to any real customer accounts. Any developer can access this Sandbox using their own self signed certificates.
 
 ## Try our API in the Sandbox
 
-We provide a regulatory sandbox that fully reflects our production APIs.
+We provide a Regulatory Sandbox that fully reflects our production APIs.
 
 ### Regulatory Sandbox
 
@@ -48,7 +48,7 @@ In Postman settings ensure SSL Certificate Verification is set to off.
 
 4.1) Client Credentials Grant
 
-![](/assets/images/ccg.png)
+![](/assets/images/ccg.jpeg)
 
 4.2) Account Access Consent
 
@@ -57,7 +57,7 @@ In Postman settings ensure SSL Certificate Verification is set to off.
 4.3) PSU Consent Flow
 TPPs can generate the consent flow URL by postman
 
-![](/assets/images/consent1.png)
+![](/assets/images/consent1.jpeg)
 
 Once the URL is constructed, open the URL to initiate the PSU consent flow
 
@@ -83,7 +83,7 @@ Once the PSU consent is successful, ClearBank will redirect back to the redirect
 
 4.4) Generate the access token
 
-![](/assets/images/accesstoken.png)
+![](/assets/images/accesstoken.jpeg)
 
 #### Step 5: Retrieve Account and Transaction Data
 Retrieve Account Data
